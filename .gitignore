@@ -1,0 +1,47 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+.env/
+
+# Datos de entrada (audios, imágenes, videos descargados)
+data/*.wav
+data/*.mp3
+data/*.mp4
+data/*.jpg
+data/*.png
+data/*.webm
+data/*.mov
+data/*.avi
+
+# Modelos descargados
+models/
+*.pt
+
+# Resultados generados
+outputs/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
